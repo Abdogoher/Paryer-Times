@@ -1,0 +1,60 @@
+*{
+margin: 0;
+box-sizing: border-box;
+}
+body{
+    background: linear-gradient(45deg ,#240165 , #05001c);
+    padding: 50px;
+    font-family: Tajawal;
+    height: 100vh;
+}
+.tittle{
+    color: white;
+    font-size: 100px;
+}
+.date{
+    color: white;
+    font-size: 40px;
+    font-weight: 200;
+}
+.container{
+    height: 300px;
+    padding: 20px 0 60px 0;
+    display: flex;
+    justify-content: space-around;
+}
+.card{
+    width: 12%;
+    height: 95%;
+    background-color: white;
+}
+.header-card{
+    background: linear-gradient(45deg , #5709ee , #7a37bf);
+    color: white;
+    font-size: 20px;
+    padding-right: 10px;
+}
+.body-card{
+    font-size: 30px;
+    height: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.city-div{
+    display: flex;
+    justify-content: center;
+    background: none;
+    color: white;
+}
+.select-city{
+    width: 200px;
+    height: 30px;
+    font-family: Tajawal;
+    font-size: 20px;
+    padding: 2px;
+    border-radius: 20px;
+}
+.opthions{
+    color: black;
+}
